@@ -1,0 +1,5 @@
+Thêm JDBC jar vào EJB module, đổi build sang JDK 8
+
+Đổi context root khi deploy bằng cách tạo file Standard Deployment Descriptor ở dự án Enterprise
+
+Tạo Message Driven Bean cần tạo JMS ConnectionFactory (ntptud_cf) và JMS Destination Resource (ntptud_dr) ở Admin Console GlassFish trước
